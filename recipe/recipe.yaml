@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.2.0"
+  version: "2.3.0"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/send2trash/send2trash-${{ version }}.tar.gz
-  sha256: e0ac412073f7984288908d9d8b8d13c82be69a615bb513d948fa2f053447970a
+  sha256: 2d18baa44d811e64800b0009de679c091e2bf376e1732ed55350b8dcbdfe84a1
 
 build:
   number: 0
