@@ -59,7 +59,9 @@ tests:
 
 about:
   license: BSD-3-Clause
-  license_file: LICENSE
+  license_file:
+    - LICENSE
+    - NOTICE
   summary: Python library to natively send files to Trash (or Recycle bin) on all platforms.
   homepage: https://pypi.org/project/send2trash
   repository: https://github.com/arsenetar/send2trash
